@@ -1,0 +1,40 @@
+/* Cards and ScrollArea Styling */
+
+/* Card Body Styling */
+QWidget#cardBody {
+    background-color: white;
+    border-radius: 16px;
+    padding: 16px;
+}
+
+/* Gray ScrollBar Styling */
+QScrollBar:vertical {
+    background: rgba(240, 240, 240, 0.3);
+    width: 12px;
+    border-radius: 6px;
+    margin: 0px;
+}
+
+QScrollBar::handle:vertical {
+    background: #bdc3c7;
+    border-radius: 6px;
+    min-height: 20px;
+    margin: 2px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: #95a5a6;
+}
+
+QScrollBar::handle:vertical:pressed {
+    background: #7f8c8d;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0px;
+    background: none;
+}
+
+QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
+    background: none;
+}

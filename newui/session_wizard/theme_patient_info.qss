@@ -1,0 +1,196 @@
+/* Patient Information Page Theme */
+/* Dark-mode safe styling using palette colors */
+
+/* Group Box Panel Styling */
+QGroupBox {
+    border: 1px solid palette(mid);
+    border-radius: 8px;
+    margin-top: 8px;
+    padding-top: 12px;
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-bottom: 12px;
+    background-color: palette(base);
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: 8px;
+    padding: 0 4px 0 4px;
+    color: palette(text);
+    font-weight: bold;
+}
+
+/* Help Text Styling */
+QLabel.help {
+    color: palette(mid);
+    font-style: italic;
+    font-size: 10px;
+    margin-top: 2px;
+    margin-bottom: 4px;
+}
+
+/* Input Field Styling */
+QLineEdit, QComboBox, QDateEdit {
+    min-height: 28px;
+    padding: 4px 8px;
+    border: 1px solid palette(mid);
+    border-radius: 4px;
+    background-color: palette(base);
+    color: palette(text);
+    selection-background-color: palette(highlight);
+}
+
+QLineEdit:focus, QComboBox:focus, QDateEdit:focus {
+    border: 2px solid palette(highlight);
+    outline: none;
+}
+
+QLineEdit:hover, QComboBox:hover, QDateEdit:hover {
+    border-color: palette(highlight);
+}
+
+/* ComboBox Dropdown Styling */
+QComboBox::drop-down {
+    border: none;
+    width: 20px;
+}
+
+QComboBox::down-arrow {
+    image: none;
+    border-left: 4px solid transparent;
+    border-right: 4px solid transparent;
+    border-top: 4px solid palette(text);
+    margin-right: 4px;
+}
+
+QComboBox QAbstractItemView {
+    border: 1px solid palette(mid);
+    background-color: palette(base);
+    selection-background-color: palette(highlight);
+    selection-color: palette(highlighted-text);
+}
+
+/* DateEdit Calendar Button */
+QDateEdit::drop-down {
+    border: none;
+    width: 20px;
+}
+
+QDateEdit::down-arrow {
+    image: none;
+    border-left: 4px solid transparent;
+    border-right: 4px solid transparent;
+    border-top: 4px solid palette(text);
+    margin-right: 4px;
+}
+
+/* Notes Text Area */
+QPlainTextEdit {
+    min-height: 96px;
+    padding: 8px;
+    border: 1px solid palette(mid);
+    border-radius: 4px;
+    background-color: palette(base);
+    color: palette(text);
+    selection-background-color: palette(highlight);
+    font-family: inherit;
+}
+
+QPlainTextEdit:focus {
+    border: 2px solid palette(highlight);
+    outline: none;
+}
+
+QPlainTextEdit:hover {
+    border-color: palette(highlight);
+}
+
+/* Error State Styling */
+QLineEdit.error, QComboBox.error, QDateEdit.error, QPlainTextEdit.error {
+    border: 2px solid palette(alternate-base);
+    background-color: palette(alternate-base);
+}
+
+/* Form Label Styling */
+QLabel#FormLabel {
+    color: palette(text);
+    font-weight: 600;
+    min-width: 140px;
+    max-width: 220px;
+    padding: 2px 3px;
+}
+
+/* Error Label Styling */
+QLabel.error {
+    color: palette(alternate-base);
+    font-weight: bold;
+    font-size: 9px;
+    margin-top: 2px;
+    margin-bottom: 4px;
+}
+
+/* Section Headers */
+QLabel.section-title {
+    color: palette(text);
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+QLabel.section-subtitle {
+    color: palette(mid);
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+/* Scroll Area Styling */
+QScrollArea {
+    border: none;
+    background-color: palette(base);
+}
+
+QScrollArea > QWidget > QWidget {
+    background-color: palette(base);
+}
+
+/* Scroll Bar Styling */
+QScrollBar:vertical {
+    background: palette(base);
+    width: 12px;
+    border-radius: 6px;
+}
+
+QScrollBar::handle:vertical {
+    background: palette(mid);
+    border-radius: 6px;
+    min-height: 20px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: palette(highlight);
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0px;
+}
+
+QScrollBar:horizontal {
+    background: palette(base);
+    height: 12px;
+    border-radius: 6px;
+}
+
+QScrollBar::handle:horizontal {
+    background: palette(mid);
+    border-radius: 6px;
+    min-width: 20px;
+}
+
+QScrollBar::handle:horizontal:hover {
+    background: palette(highlight);
+}
+
+QScrollBar::add-line:horizontal, QScrollBar::sub-line:horizontal {
+    width: 0px;
+}

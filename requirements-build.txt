@@ -1,0 +1,28 @@
+# Core GUI Framework
+PyQt5==5.15.10
+
+# Audio Processing Libraries
+praat-parselmouth==0.4.3
+librosa==0.10.1
+sounddevice==0.4.6
+PyAudio==0.2.11
+
+# Scientific Computing
+numpy==1.24.3
+scipy==1.11.1
+pandas==2.0.3
+
+# Data Visualization
+matplotlib==3.7.2
+seaborn==0.12.2
+
+# PDF Report Generation
+reportlab==4.0.4
+fpdf2==2.7.6
+
+# Additional Utilities
+python-dateutil==2.8.2
+pydub==0.25.1
+
+# Build Tools
+pyinstaller==6.3.0

@@ -1,0 +1,620 @@
+/* Global Button and Interactive Element Hover Effects */
+
+/* QPushButton - Ghost Pill Styling */
+QPushButton {
+    background-color: transparent;
+    border: 1px solid palette(mid);
+    border-radius: 20px;
+    padding: 8px 16px;
+    font-weight: 500;
+    color: palette(button-text);
+}
+
+QPushButton:hover {
+    background-color: palette(alternate-base);
+    color: palette(button-text);
+    border-color: palette(mid);
+}
+
+QPushButton:pressed {
+    background-color: palette(midlight);
+    color: palette(button-text);
+    border-color: palette(mid);
+}
+
+QPushButton:disabled {
+    background-color: transparent;
+    color: palette(placeholder-text);
+    border-color: palette(placeholder-text);
+    opacity: 0.5;
+}
+
+/* QToolButton - Ghost Pill Styling */
+QToolButton {
+    background-color: transparent;
+    border: 1px solid palette(mid);
+    border-radius: 20px;
+    padding: 8px 16px;
+    font-weight: 500;
+    color: palette(button-text);
+}
+
+QToolButton:hover {
+    background-color: palette(alternate-base);
+    color: palette(button-text);
+    border-color: palette(mid);
+}
+
+QToolButton:pressed {
+    background-color: palette(midlight);
+    color: palette(button-text);
+    border-color: palette(mid);
+}
+
+QToolButton:checked {
+    background-color: palette(alternate-base);
+    color: palette(button-text);
+    border-color: palette(mid);
+}
+
+QToolButton:checked:hover {
+    background-color: palette(midlight);
+    color: palette(button-text);
+    border-color: palette(mid);
+}
+
+/* QCheckBox hover effects */
+QCheckBox {
+    spacing: 8px;
+}
+
+QCheckBox::indicator {
+    width: 16px;
+    height: 16px;
+    border: 1px solid palette(mid);
+    border-radius: 3px;
+    background-color: palette(base);
+}
+
+QCheckBox::indicator:hover {
+    border-color: palette(highlight);
+    background-color: palette(highlight);
+}
+
+QCheckBox::indicator:checked {
+    background-color: palette(highlight);
+    border-color: palette(highlight);
+}
+
+QCheckBox::indicator:checked:hover {
+    background-color: palette(dark);
+    border-color: palette(dark);
+}
+
+/* QComboBox hover effects */
+QComboBox {
+    border: 1px solid palette(mid);
+    border-radius: 4px;
+    padding: 4px 8px;
+    background-color: palette(base);
+    min-width: 6em;
+}
+
+QComboBox:hover {
+    border-color: palette(highlight);
+    background-color: palette(highlight);
+    color: palette(highlighted-text);
+}
+
+QComboBox::drop-down {
+    border: none;
+    width: 20px;
+}
+
+QComboBox::drop-down:hover {
+    background-color: palette(dark);
+}
+
+QComboBox::down-arrow {
+    width: 12px;
+    height: 12px;
+}
+
+QComboBox QAbstractItemView {
+    border: 1px solid palette(mid);
+    background-color: palette(base);
+    selection-background-color: palette(highlight);
+    selection-color: palette(highlighted-text);
+}
+
+QComboBox QAbstractItemView::item {
+    padding: 4px 8px;
+    border: none;
+}
+
+QComboBox QAbstractItemView::item:hover {
+    background-color: palette(highlight);
+    color: palette(highlighted-text);
+}
+
+/* QSlider hover effects */
+QSlider::groove:horizontal {
+    border: 1px solid palette(mid);
+    height: 8px;
+    background: palette(window);
+    border-radius: 4px;
+}
+
+QSlider::handle:horizontal {
+    background: palette(button);
+    border: 1px solid palette(mid);
+    width: 18px;
+    margin: -5px 0;
+    border-radius: 9px;
+}
+
+QSlider::handle:horizontal:hover {
+    background: palette(highlight);
+    border-color: palette(highlight);
+}
+
+QSlider::handle:horizontal:pressed {
+    background: palette(dark);
+    border-color: palette(dark);
+}
+
+QSlider::groove:vertical {
+    border: 1px solid palette(mid);
+    width: 8px;
+    background: palette(window);
+    border-radius: 4px;
+}
+
+QSlider::handle:vertical {
+    background: palette(button);
+    border: 1px solid palette(mid);
+    height: 18px;
+    margin: 0 -5px;
+    border-radius: 9px;
+}
+
+QSlider::handle:vertical:hover {
+    background: palette(highlight);
+    border-color: palette(highlight);
+}
+
+QSlider::handle:vertical:pressed {
+    background: palette(dark);
+    border-color: palette(dark);
+}
+
+/* QRadioButton hover effects */
+QRadioButton {
+    spacing: 8px;
+}
+
+QRadioButton::indicator {
+    width: 16px;
+    height: 16px;
+    border: 1px solid palette(mid);
+    border-radius: 8px;
+    background-color: palette(base);
+}
+
+QRadioButton::indicator:hover {
+    border-color: palette(highlight);
+    background-color: palette(highlight);
+}
+
+QRadioButton::indicator:checked {
+    background-color: palette(highlight);
+    border-color: palette(highlight);
+}
+
+QRadioButton::indicator:checked:hover {
+    background-color: palette(dark);
+    border-color: palette(dark);
+}
+
+/* QSpinBox hover effects */
+QSpinBox {
+    border: 1px solid palette(mid);
+    border-radius: 4px;
+    padding: 4px 8px;
+    background-color: palette(base);
+}
+
+QSpinBox:hover {
+    border-color: palette(highlight);
+    background-color: palette(highlight);
+    color: palette(highlighted-text);
+}
+
+QSpinBox::up-button {
+    subcontrol-origin: border;
+    subcontrol-position: top right;
+    width: 16px;
+    border-left: 1px solid palette(mid);
+    border-bottom: 1px solid palette(mid);
+    border-top-right-radius: 4px;
+    background-color: palette(button);
+}
+
+QSpinBox::up-button:hover {
+    background-color: palette(highlight);
+}
+
+QSpinBox::up-button:pressed {
+    background-color: palette(dark);
+}
+
+QSpinBox::down-button {
+    subcontrol-origin: border;
+    subcontrol-position: bottom right;
+    width: 16px;
+    border-left: 1px solid palette(mid);
+    border-bottom-right-radius: 4px;
+    background-color: palette(button);
+}
+
+QSpinBox::down-button:hover {
+    background-color: palette(highlight);
+}
+
+QSpinBox::down-button:pressed {
+    background-color: palette(dark);
+}
+
+/* QTabBar hover effects */
+QTabBar::tab {
+    background-color: palette(window);
+    border: 1px solid palette(mid);
+    padding: 8px 16px;
+    margin-right: 2px;
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+}
+
+QTabBar::tab:hover {
+    background-color: palette(highlight);
+    color: palette(highlighted-text);
+}
+
+QTabBar::tab:selected {
+    background-color: palette(base);
+    border-bottom-color: palette(base);
+}
+
+QTabBar::tab:selected:hover {
+    background-color: palette(highlight);
+    color: palette(highlighted-text);
+}
+
+/* QMenuBar hover effects */
+QMenuBar::item {
+    background-color: transparent;
+    padding: 4px 8px;
+    border-radius: 3px;
+}
+
+QMenuBar::item:hover {
+    background-color: palette(highlight);
+    color: palette(highlighted-text);
+}
+
+QMenuBar::item:pressed {
+    background-color: palette(dark);
+    color: palette(highlighted-text);
+}
+
+/* QMenu hover effects */
+QMenu::item {
+    padding: 6px 20px;
+    border-radius: 3px;
+}
+
+QMenu::item:hover {
+    background-color: palette(highlight);
+    color: palette(highlighted-text);
+}
+
+QMenu::item:selected {
+    background-color: palette(highlight);
+    color: palette(highlighted-text);
+}
+
+/* QScrollBar hover effects */
+QScrollBar:vertical {
+    background-color: palette(window);
+    width: 12px;
+    border-radius: 6px;
+}
+
+QScrollBar::handle:vertical {
+    background-color: palette(mid);
+    border-radius: 6px;
+    min-height: 20px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background-color: palette(highlight);
+}
+
+QScrollBar::handle:vertical:pressed {
+    background-color: palette(dark);
+}
+
+QScrollBar:horizontal {
+    background-color: palette(window);
+    height: 12px;
+    border-radius: 6px;
+}
+
+QScrollBar::handle:horizontal {
+    background-color: palette(mid);
+    border-radius: 6px;
+    min-width: 20px;
+}
+
+QScrollBar::handle:horizontal:hover {
+    background-color: palette(highlight);
+}
+
+QScrollBar::handle:horizontal:pressed {
+    background-color: palette(dark);
+}
+
+/* QGroupBox hover effects for clickable group boxes */
+QGroupBox {
+    border: 1px solid palette(mid);
+    border-radius: 4px;
+    margin-top: 10px;
+    padding-top: 10px;
+    font-weight: bold;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: 10px;
+    padding: 0 5px 0 5px;
+}
+
+/* Clickable QGroupBox (if needed) */
+QGroupBox[clickable="true"]:hover {
+    background-color: palette(alternate-base);
+    border-color: palette(highlight);
+}
+
+/* QLabel hover effects for clickable labels */
+QLabel[clickable="true"] {
+    color: palette(link);
+    text-decoration: underline;
+}
+
+QLabel[clickable="true"]:hover {
+    color: palette(highlight);
+    background-color: palette(highlight);
+    color: palette(highlighted-text);
+    border-radius: 3px;
+    padding: 2px 4px;
+}
+
+/* QFrame hover effects for clickable frames */
+QFrame[clickable="true"]:hover {
+    background-color: palette(alternate-base);
+    border-color: palette(highlight);
+}
+
+/* QWizard button hover effects */
+QWizard QPushButton {
+    background-color: palette(button);
+    border: 1px solid palette(mid);
+    border-radius: 4px;
+    padding: 6px 12px;
+    font-weight: 500;
+    min-width: 80px;
+}
+
+QWizard QPushButton:hover {
+    background-color: palette(highlight);
+    color: palette(highlighted-text);
+    border-color: palette(highlight);
+}
+
+QWizard QPushButton:pressed {
+    background-color: palette(dark);
+    color: palette(highlighted-text);
+}
+
+QWizard QPushButton:disabled {
+    background-color: palette(window);
+    color: palette(placeholder-text);
+    border-color: palette(mid);
+}
+
+/* Wizard Navigation Buttons - Ghost Pill Styling */
+QWizard #qt_wizard_backbutton,
+QWizard #qt_wizard_nextbutton,
+QWizard #qt_wizard_finishbutton,
+QWizard #qt_wizard_cancelbutton {
+    background-color: transparent !important;
+    border: 1px solid palette(mid) !important;
+    border-radius: 20px !important;
+    padding: 8px 16px !important;
+    font-weight: 500;
+    min-width: 80px;
+    color: palette(button-text) !important;
+}
+
+QWizard #qt_wizard_backbutton:hover,
+QWizard #qt_wizard_nextbutton:hover,
+QWizard #qt_wizard_finishbutton:hover,
+QWizard #qt_wizard_cancelbutton:hover {
+    background-color: palette(alternate-base) !important;
+    border-color: palette(mid) !important;
+    color: palette(button-text) !important;
+}
+
+QWizard #qt_wizard_backbutton:pressed,
+QWizard #qt_wizard_nextbutton:pressed,
+QWizard #qt_wizard_finishbutton:pressed,
+QWizard #qt_wizard_cancelbutton:pressed {
+    background-color: palette(midlight) !important;
+    border-color: palette(mid) !important;
+    color: palette(button-text) !important;
+}
+
+QWizard #qt_wizard_backbutton:disabled,
+QWizard #qt_wizard_nextbutton:disabled,
+QWizard #qt_wizard_finishbutton:disabled,
+QWizard #qt_wizard_cancelbutton:disabled {
+    background-color: transparent !important;
+    color: palette(placeholder-text) !important;
+    border-color: palette(placeholder-text) !important;
+    opacity: 0.5;
+}
+
+/* Custom Button Classes - Ghost Pill Styling */
+BaseButton {
+    background-color: transparent;
+    border: 1px solid palette(mid);
+    border-radius: 20px;
+    padding: 8px 16px;
+    font-weight: 500;
+    color: palette(button-text);
+}
+
+BaseButton:hover {
+    background-color: palette(alternate-base);
+    color: palette(button-text);
+    border-color: palette(mid);
+}
+
+BaseButton:pressed {
+    background-color: palette(midlight);
+    color: palette(button-text);
+    border-color: palette(mid);
+}
+
+PrimaryButton {
+    background-color: transparent;
+    color: palette(highlight);
+    border: 1px solid palette(highlight);
+    border-radius: 20px;
+    padding: 8px 16px;
+    font-weight: 600;
+}
+
+PrimaryButton:hover {
+    background-color: palette(highlight);
+    color: palette(highlighted-text);
+    border-color: palette(highlight);
+}
+
+PrimaryButton:pressed {
+    background-color: palette(dark);
+    color: palette(highlighted-text);
+    border-color: palette(dark);
+}
+
+SecondaryButton {
+    background-color: transparent;
+    color: palette(highlight);
+    border: 1px solid palette(highlight);
+    border-radius: 20px;
+    padding: 8px 16px;
+    font-weight: 500;
+}
+
+SecondaryButton:hover {
+    background-color: palette(highlight);
+    color: palette(highlighted-text);
+    border-color: palette(highlight);
+}
+
+SecondaryButton:pressed {
+    background-color: palette(dark);
+    color: palette(highlighted-text);
+    border-color: palette(dark);
+}
+
+LinkButton {
+    background-color: transparent;
+    color: palette(link);
+    border: 1px solid palette(mid);
+    border-radius: 20px;
+    padding: 8px 16px;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+LinkButton:hover {
+    background-color: palette(alternate-base);
+    color: palette(link);
+    border-color: palette(mid);
+}
+
+LinkButton:pressed {
+    background-color: palette(midlight);
+    color: palette(link);
+    border-color: palette(mid);
+}
+
+DangerButton {
+    background-color: transparent;
+    color: #dc3545;
+    border: 1px solid #dc3545;
+    border-radius: 20px;
+    padding: 8px 16px;
+    font-weight: 600;
+}
+
+DangerButton:hover {
+    background-color: #dc3545;
+    color: white;
+    border-color: #dc3545;
+}
+
+DangerButton:pressed {
+    background-color: #c82333;
+    color: white;
+    border-color: #c82333;
+}
+
+SuccessButton {
+    background-color: transparent;
+    color: #28a745;
+    border: 1px solid #28a745;
+    border-radius: 20px;
+    padding: 8px 16px;
+    font-weight: 600;
+}
+
+SuccessButton:hover {
+    background-color: #28a745;
+    color: white;
+    border-color: #28a745;
+}
+
+SuccessButton:pressed {
+    background-color: #218838;
+    color: white;
+    border-color: #218838;
+}
+
+/* Focus indicators for accessibility */
+QPushButton:focus,
+QToolButton:focus,
+QCheckBox:focus,
+QRadioButton:focus,
+QComboBox:focus,
+QSpinBox:focus,
+BaseButton:focus,
+PrimaryButton:focus,
+SecondaryButton:focus,
+LinkButton:focus,
+DangerButton:focus,
+SuccessButton:focus {
+    outline: 2px solid palette(highlight);
+    outline-offset: 1px;
+}
